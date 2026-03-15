@@ -6,6 +6,10 @@ This project fine-tunes a Vision Transformer (ViT) on the EuroSAT-RGB dataset us
 - **Base Model:** [google/vit-base-patch16-224-in21k](https://huggingface.co/google/vit-base-patch16-224-in21k)
 - **Dataset:** [timm/eurosat-rgb](https://huggingface.co/datasets/timm/eurosat-rgb) (10 classes: Annual Crop, Forest, Herbaceous Vegetation, Highway, Industrial, Pasture, Permanent Crop, Residential, River, Sea Lake)
 
+## Evaluation Metrics
+- **Validation Accuracy (on 10% split):** ~98.24%
+- **Test Accuracy (on 20% holdout split):** ~97.79%
+
 ## Requirements
 
 This project uses Python 3.12+ and `pyproject.toml` for dependency management. The main dependencies are:
